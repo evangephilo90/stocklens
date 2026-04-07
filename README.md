@@ -44,7 +44,7 @@ Track your holdings, visualize P&L with an interactive treemap, benchmark your p
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/stocklens.git
+git clone https://github.com/evangephilo90/stocklens.git
 cd stocklens
 ```
 
